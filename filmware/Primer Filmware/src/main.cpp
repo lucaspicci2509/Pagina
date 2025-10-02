@@ -1,15 +1,33 @@
 #include <Arduino.h>
+#includePath "DHT.h"
 
-// put function declarations here:
-int myFunction(int, int);
+#define DHTPIN 2 //defino el gpio 
+#define DHTTYPE DHT22 //defino tipo de sensor DHT (11 o 22)
+
+DHT dht(DHTPIN, DHTTYPE);//defino objeto
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+   Serial.begin(9600); // Inicializar el PUERTO SERIAL
+  Serial.println(F("Testeando Sensor DHT22...!"));
+
+  dht.begin(); // Inicializar el sensor DHT22
+  
 }
 
 void loop() {
   // put your main code here, to run repeatedly:
+  delay(2000);//Tiempo entre muestreo
+
+   float h = dht.readHumidity();//Se Imprime Humedad
+
+    float t = dht.readTemperature();//Se Imprime En Celsius
+    
+  Serial.print(F("Hum: "));
+  Serial.print(h);
+  Serial.print(F("%"));
+  Serial.print(F("Temp:"));
+  Serial.print(t);
+  Serial.print(F("°C "));
 }
 
 // put function definitions here:
