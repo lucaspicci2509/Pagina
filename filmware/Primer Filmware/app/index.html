@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panel IoT - DHT22</title>
+  <link rel="stylesheet" href="/app/styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsi-1fYxHoqBeXD-42cEprdx1oGpnTxZjXVw&s" alt="Logo" />
+      <span>Panel IoT</span>
+    </div>
+    <div class="theme-toggle">
+      <input type="checkbox" id="theme-switch" />
+      <label for="theme-switch">
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+      </label>
+    </div>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Temperatura</h2>
+      <p id="temp">-- °C</p>
+    </section>
+    <section class="card">
+      <h2>Humedad</h2>
+      <p id="hum">-- %</p>
+    </section>
+  </main>
+</body>
+</html>
