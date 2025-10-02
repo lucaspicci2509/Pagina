@@ -1,5 +1,5 @@
 #include <Arduino.h>
-#includePath "DHT.h"
+#include "DHT.h"
 
 #define DHTPIN 2 //defino el gpio 
 #define DHTTYPE DHT22 //defino tipo de sensor DHT (11 o 22)
